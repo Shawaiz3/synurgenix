@@ -28,8 +28,9 @@ const Navbar = () => {
           isVisible ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4"
         }`}
       >
+        <Link href="/">
         <Image src={Logo} alt="logo" className="h-12 sm:h-16 md:h-22 w-auto" />
-
+        </Link>
         {/* <h1 className="text-3xl font-bold text-white">Logo</h1> */}
         <div className="lg:flex hidden gap-10 text-white text-lg font-medium items-center">
           <Link

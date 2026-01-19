@@ -32,18 +32,18 @@ const Footer = () => {
 
           <div className="space-y-1.5 md:space-y-2 text-sm md:text-lg">
             <p className="mt-4 md:mt-7">
-              123 Artique Street, Creativity City, Designland{" "}
+              1107 335 Webb drive, Missisauga, L5B 4A, Canada
             </p>
-            <p>info@yoursite.com</p>
-            <p>0842118992011</p>
+            <p>Info@synurgenix.com</p>
+            <p>+16138690851</p>
           </div>
-          <div className="flex mt-4 gap-3">
-            {[TWITTER, FB, IG, LI].map((icon, index) => (
-              <Link key={index} href={"#"} className="hover:opacity-80 transition-opacity">
+          {/* <div className="flex mt-4 gap-3">
+            {[LI].map((icon, index) => (
+              <Link key={index} href={"https://www.linkedin.com/company/synurgenix/"} className="hover:opacity-80 transition-opacity">
                 <Image src={icon} alt="social" className="w-6 h-6 md:w-auto md:h-auto" />
               </Link>
             ))}
-          </div>
+          </div> */}
         </motion.div>
         <motion.div 
           className="pt-0 sm:pt-0 lg:pt-0"
@@ -53,12 +53,12 @@ const Footer = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
         >
           <ul className={`${interSans.className} font-light text-[#6D6D6D]`}>
-            <li className="text-black text-xl md:text-2xl font-semibold mb-4 md:mb-6">Company</li>
+            <li className="text-[#80C41F] text-xl md:text-2xl font-semibold mb-4 md:mb-6">Company</li>
             {[
               { href: "/about", label: "About Us" },
-              { href: "/careers", label: "Careers" },
-              { href: "/privacy-policy", label: "Privacy Policy" },
-              { href: "/terms-of-service", label: "Terms of Service" },
+              { href: "/contact-us", label: "Contact Us" },
+              { href: "/coverage", label: "Our Coverage" },
+              { href: "https://www.linkedin.com/company/synurgenix/", label: "LinkedIn" },
             ].map((item, index) => (
               <li 
                 key={index}
@@ -77,12 +77,12 @@ const Footer = () => {
           transition={{ duration: 0.5, delay: 0.2 }}
         >
           <ul className={`text-[#6D6D6D]`}>
-            <li className="text-black text-xl md:text-2xl font-semibold mb-4 md:mb-6">Services</li>
+            <li className="text-[#80C41F] text-xl md:text-2xl font-semibold mb-4 md:mb-6">Services</li>
             {[
               { href: "/infrastructure-services", label: "IT Infrastructure" },
-              { href: "/careers", label: "24/7 IT Helpdesk" },
-              { href: "/privacy-policy", label: "Full-Time IT Staffing" },
-              { href: "/terms-of-service", label: "Global Deployments" },
+              { href: "/wireless-survey", label: "Wireless Survey" },
+              { href: "/application-development", label: "Application Deployments" },
+              { href: "/fulltime-resources-allocation", label: "Full-Time Resources Allocation" },
             ].map((item, index) => (
               <li
                 key={index}
@@ -101,7 +101,7 @@ const Footer = () => {
           transition={{ duration: 0.5, delay: 0.3 }}
         >
           <p
-            className={`text-black text-lg ${interSans.className} font-semibold mb-2 md:mb-4`}
+            className={`text-[#80C41F] text-lg ${interSans.className} font-semibold mb-2 md:mb-4`}
           >
             Stay Updated with Our Insights
           </p>
@@ -131,7 +131,7 @@ const Footer = () => {
         className="max-w-full mx-5 lg:mx-auto lg:max-w-7xl"
       />
       <motion.div 
-        className="flex gap-y-4 flex-col md:flex-row items-center justify-between mx-auto max-w-7xl px-5 lg:px-0 py-6 md:py-8"
+        className="flex gap-y-4 flex-col md:flex-row items-center justify-center mx-auto max-w-7xl px-5 lg:px-0 py-6 md:py-8"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -142,7 +142,7 @@ const Footer = () => {
         >
           © 2025 Synurgenix. All Rights Reserved.
         </p>
-        <ul className={`flex gap-6 md:gap-9 text-[#6D6D6D]`}>
+        {/* <ul className={`flex gap-6 md:gap-9 text-[#6D6D6D]`}>
           {[
             { href: "/blog", label: "Blog" },
             { href: "/case-studies", label: "Case Studies" },
@@ -155,7 +155,7 @@ const Footer = () => {
               <Link href={item.href}>{item.label}</Link>
             </li>
           ))}
-        </ul>
+        </ul> */}
       </motion.div>
     </footer>
   );

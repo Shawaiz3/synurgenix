@@ -79,16 +79,29 @@ const Form = () => {
           htmlFor="Phone Number"
           className="block text-base font-medium text-gray-900"
         >
-          Last name
+          Phone number
         </label>
-        <div className="mt-2">
+        <div className="mt-2 flex rounded-lg border border-gray-300 focus-within:border-[#FF8157] overflow-hidden">
+          {/* Country Code */}
+          <select
+            name="countryCode"
+            className="bg-gray-100 px-3 text-gray-900 text-sm outline-none"
+          >
+            <option value="+1">🇨🇦 +1</option>
+            <option value="+1">🇺🇸 +1</option>
+            <option value="+44">🇬🇧 +44</option>
+            <option value="+61">🇦🇺 +61</option>
+            <option value="+92">🇵🇰 +92</option>
+            <option value="+91">🇮🇳 +91</option>
+          </select>
+
           <input
             id="Phone Number"
             name="Phone Number"
-            type="number"
-            placeholder="Enter your Phone Number"
-            autoComplete="Phone Number"
-            className="block w-full rounded-lg bg-white px-3 py-3 text-base text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-[#6d6d6d] focus:outline-2 focus:-outline-offset-2 focus:outline-[#FF8157] sm:text-sm/6"
+            type="tel"
+            placeholder="Enter your phone"
+            autoComplete="tel"
+            className="flex-1 px-3 py-3 text-base text-gray-900 outline-none placeholder:text-[#6d6d6d] sm:text-sm/6"
           />
         </div>
       </div>

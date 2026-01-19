@@ -92,7 +92,7 @@ const ContactUs = () => {
                     lineHeight: "24px",
                   }}
                 >
-                  info@synugenix.com
+                  Info@synurgenix.com
                 </p>
               </div>
               <div className="space-y-3">
@@ -114,7 +114,7 @@ const ContactUs = () => {
                     lineHeight: "24px",
                   }}
                 >
-                  +1 (123) 456-7890
+                +16138690851
                 </p>
               </div>
             </div>
@@ -137,7 +137,7 @@ const ContactUs = () => {
                   lineHeight: "24px",
                 }}
               >
-                123 Digital Avenue, Suite 456, Tech City, CA 90001, USA
+                1107 335 Webb drive, Missisauga, L5B 4A, Canada
               </p>
             </div>
             <div>
@@ -154,9 +154,9 @@ const ContactUs = () => {
               </p>
               <div className="flex mt-2 gap-3.5">
                 {[
-                  { icon: TWITTER, alt: "twitter" },
-                  { icon: FB, alt: "facebook" },
-                  { icon: IG, alt: "instagram" },
+                  // { icon: TWITTER, alt: "twitter" },
+                  // { icon: FB, alt: "facebook" },
+                  // { icon: IG, alt: "instagram" },
                   { icon: LI, alt: "linkedin" },
                 ].map((social, index) => (
                   <motion.div
@@ -165,7 +165,7 @@ const ContactUs = () => {
                     whileTap={{ scale: 0.9 }}
                     transition={{ type: "spring", stiffness: 400 }}
                   >
-                    <Link href={"#"}>
+                    <Link href={"https://www.linkedin.com/company/synurgenix/"}>
                       <Image src={social.icon} alt={social.alt} />
                     </Link>
                   </motion.div>
