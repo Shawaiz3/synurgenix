@@ -78,7 +78,7 @@ const Navbar = () => {
           className="gap-3 hidden md:flex bg-white px-6 py-3 rounded-xl text-[#0A3C87] transition-all duration-200 hover:scale-105 hover:shadow-lg"
         >
           Contact us{" "}
-          <Image src={"north_east.svg"} alt="arrow" width={24} height={24} />
+          <Image src={"/north_east.svg"} alt="arrow" width={24} height={24} />
         </Link>
         <button
           onClick={() => setIsOpen(!isOpen)}

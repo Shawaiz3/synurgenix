@@ -19,7 +19,7 @@ const Coverage = () => {
       <Region title="Africa" img={AFRICA} imgMobile={AFRICAMOB} />
       <Region title="Asia-Pacific" img={ASIA} imgMobile={ASIAMOB} />
       <Region title="Europe" img={EU} imgMobile={EU_MOB} />
-      <Region title="Americas" img={AMERICAS} imgMobile={AMERICASMOB} />
+      <Region title="America" img={AMERICAS} imgMobile={AMERICASMOB} />
       <Grow image="promo.webp" />
     </div>
   );

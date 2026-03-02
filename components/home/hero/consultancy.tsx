@@ -59,14 +59,14 @@ const Consultancy = () => {
         }}
       >
         <Image
-          src="consult.svg"
+          src="/consult.svg"
           alt="consult"
           width={202}
           height={282}
           className="hidden md:flex object-cover"
         />
         <Image
-          src="consult mobile.svg"
+          src="/consult mobile.svg"
           alt="consult"
           width={109}
           height={205}
@@ -123,7 +123,7 @@ const Consultancy = () => {
         {/* Desktop Experience Image with Text Overlay */}
         <div className="hidden md:flex relative">
           <Image
-            src={"Experiences.png"}
+            src={"/Experiences.png"}
             alt="experiences"
             width={290}
             height={282}
@@ -174,7 +174,7 @@ const Consultancy = () => {
         
         {/* Mobile Experience Image */}
         <Image
-          src={"Experiences mobile.svg"}
+          src={"/Experiences mobile.svg"}
           alt="experiences"
           width={142}
           height={165}
@@ -182,7 +182,7 @@ const Consultancy = () => {
           style={{ borderTopLeftRadius: "16px", borderBottomLeftRadius: "16px" }}
         />
         <Image
-          src={"stats.svg"}
+          src={"/stats.svg"}
           className="hidden md:flex object-cover"
           alt="stats"
           width={346}
@@ -191,7 +191,7 @@ const Consultancy = () => {
           style={{ borderTopRightRadius: "16px", borderBottomRightRadius: "16px" }}
         />
         <Image
-          src={"stats mobile.svg"}
+          src={"/stats mobile.svg"}
           className="md:hidden object-cover"
           alt="stats"
           width={206}

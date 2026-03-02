@@ -226,7 +226,7 @@ const Footer = () => {
         <p
           className={`text-[#6D6D6D] text-sm md:text-lg font-light ${interSans.className} text-center md:text-left`}
         >
-          © 2025 Synurgenix. All Rights Reserved.
+          © 2026 Synurgenix. All Rights Reserved.
         </p>
         {/* <ul className={`flex gap-6 md:gap-9 text-[#6D6D6D]`}>
           {[
