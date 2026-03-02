@@ -10,7 +10,6 @@ import Fortinet from "@/public/fortinet.svg";
 import Cisco from "@/public/cisco.svg";
 import Ibm from "@/public/ibm.svg";
 import Imac from "@/public/imac.svg";
-import Crestron from "@/public/crestron.svg";
 
 const OemMarquee = () => {
   return (
@@ -19,7 +18,6 @@ const OemMarquee = () => {
       <Image className="mx-10" src={Ibm} alt="ibm" />
       <Image className="mx-10" src={MICRO} alt="microsoft" />
       <Image className="mx-10" src={Imac} alt="imac" />
-      <Image className="mx-10" src={Crestron} alt="crestron" />
       <Image className="mx-10" src={EMC} alt="emc" />
       <Image className="mx-10" src={ENK} alt="enkahu" />
       <Image className="mx-10" src={DLINK} alt="dlink" />
